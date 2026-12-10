@@ -107,13 +107,13 @@ form.addEventListener("submit", async e => {
       body: JSON.stringify(body)
     });
     if (res.ok) {
-      statusMsg.textContent = "✅ Message sent! I'll get back to you soon.";
+      statusMsg.textContent = "Message sent! I'll get back to you soon.";
       form.reset();
     } else {
-      statusMsg.textContent = "❌ Something went wrong. Please try again.";
+      statusMsg.textContent = "Something went wrong. Please try again.";
     }
   } catch (err) {
-    statusMsg.textContent = "⚠️ Backend not connected yet (we set it up in Day 2).";
+    statusMsg.textContent = "Backend not connected yet.";
   }
   sendBtn.disabled = false;
 });
