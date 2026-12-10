@@ -1,8 +1,8 @@
-# Golda Stephe | Personal Portfolio 🌐
+# Golda Stephe | Personal Portfolio
 
 A full stack personal portfolio showcasing my projects, skills and certifications, built with a Node.js/Express backend and a MongoDB database.
 
-🔗 **Live site:** ✏️ https://YOUR-SITE.vercel.app
+🔗 **Live site:** https://golda-stephe-personal-portfolio.vercel.app/
 
 ## Features
 - Responsive dark UI with smooth scroll animations
