@@ -16,7 +16,7 @@ const projects = [
     title: "MediMind",
     type: "IoT · Hackathon",
     description: "Smart IoT medicine dispenser built at Blaze a Trail 3.0. Sends timed reminders and logs doses to improve medication adherence. Selected for startup incubation.",
-    techStack: "NodeMCU ESP8266, Blynk IoT, Arduino, Google Sheets",
+    techStack: "NodeMCU ESP8266, Blynk IoT, Google Sheets",
     githubLink: "https://github.com/gsgolda-bot/MediMind.git",
     liveLink: "",
     order: 1
@@ -24,8 +24,8 @@ const projects = [
   {
     title: "LPG Leak Detector",
     type: "IoT · Mini Project",
-    description: "Safety system that monitors gas and temperature, sounds an alarm and automatically closes the cylinder valve. Built for household and industrial use.",
-    techStack: "Arduino, MQ-2 Gas Sensor, LCD, C++",
+    description: "Safety system that monitors gas, sounds an alarm and automatically closes the cylinder valve. Built for household and industrial use.",
+    techStack: "Arduino, MQ-2 Gas Sensor, C++",
     githubLink: "https://github.com/gsgolda-bot/LPG-gas-detector.git",
     liveLink: "",
     order: 2
@@ -42,7 +42,7 @@ const projects = [
   {
     title: "Personal Portfolio",
     type: "Full Stack",
-    description: "A full stack personal portfolio with a Node.js and Express backend and a MongoDB database for projects and messages.",
+    description: "A full stack personal portfolio with a Node.js and Express backend and a MongoDB database.",
     techStack: "HTML, CSS, JavaScript, Node.js, Express, MongoDB",
     githubLink: "https://github.com/your-username/portfolio",
     liveLink: "",

@@ -1,5 +1,3 @@
-// ===================== ✏️ EDIT YOUR PROJECTS HERE =====================
-// Copy a { ... } block to add more. (After Day 2, these come from MongoDB.)
 const backupProjects = [
   {
     title: "MediMind",
