@@ -40,7 +40,7 @@ portfolio/
 4. Run `node server.js` and open http://localhost:3000
 
 ## Screenshots
-![Home](image/home-page.png)
+![Home](image/home_page.png)
 
 ## Author
 Golda Stephe G S · ECE, St. Joseph's Institute of Technology, Chennai
