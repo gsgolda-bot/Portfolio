@@ -44,7 +44,7 @@ const projects = [
     type: "Full Stack",
     description: "A full stack personal portfolio with a Node.js and Express backend and a MongoDB database.",
     techStack: "HTML, CSS, JavaScript, Node.js, Express, MongoDB",
-    githubLink: "https://github.com/your-username/portfolio",
+    githubLink: "https://github.com/gsgolda-bot/Portfolio.git",
     liveLink: "",
     order: 4
   }
