@@ -67,7 +67,21 @@ app.post("/api/contact", async (req, res) => {
       email: String(email).slice(0, 150),
       message: String(message).slice(0, 1500)
     });
-
+    try {
+    if (process.env.SHEET_URL) {
+    await fetch(process.env.SHEET_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        name: String(name).slice(0, 100),
+        email: String(email).slice(0, 150),
+        message: String(message).slice(0, 1500)
+      })
+    });
+  }
+  } catch (err) {
+  console.error("Sheet error:", err.message);
+  }
     res.json({ ok: true });
   } catch (e) {
     console.error(e.message);

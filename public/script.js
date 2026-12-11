@@ -28,7 +28,7 @@ const backupProjects = [
     type: "Full Stack · Intern",
     description: "This website: a full stack portfolio with a Node.js and Express backend and a MongoDB database for projects and messages.",
     techStack: "HTML, CSS, JavaScript, Node.js, Express, MongoDB",
-    githubLink: "https://github.com/gsgolda-bot/Portfolio.git",
+    githubLink: "https://github.com/gsgolda-bot/portfolio.git",
     liveLink: ""
   }
 ];
